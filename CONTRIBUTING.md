@@ -19,7 +19,7 @@
 
 - 在组织仓库右上角点 **Fork**,fork 到你自己的账号。**不要**用"下载 / 新建仓库 / 复制粘贴"——那不是 fork,无法把 PR 发回组织仓库。
 - **可见性:**
-  - 父仓库是 **private** → 你的 fork 也是 **private**(只有你能看到)。组织需在 *Settings → Member privileges* 开启 **Allow forking**。
+  - 父仓库是 **private** → 你的 fork 也是 **private**(只有你能看到)。
   - 父仓库是 **public** → fork 一定是 **public**;GitHub 不允许把 public 仓库的 fork 设为私有。
 
 ## 3. 克隆你的 fork
@@ -124,7 +124,7 @@ git push origin main
 
 - Click **Fork** (top-right of the org repo) to fork to your own account. Do **not** use download / new-repo / copy — a plain copy is not a fork and **cannot** open a PR back to the org repo.
 - **Visibility:**
-  - If the parent repo is **private**, your fork is **private**. The org must enable **Allow forking** under *Settings → Member privileges*.
+  - If the parent repo is **private**, your fork is **private**.
   - If the parent repo is **public**, the fork is **public**; GitHub does not allow a private fork of a public repo.
 
 ## 3. Clone your fork
