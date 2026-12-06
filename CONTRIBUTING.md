@@ -13,7 +13,7 @@
 
 - 有 GitHub 账号,并阅读该仓库的 `README.md`。
 - 贡献通过 **Fork + Pull Request**,由 owner 审核后合并。
-- 如果你只是组织 member(默认只读),这正是预期的:fork 到自己名下再提 PR。
+- 组织 member(默认只读),fork 到自己名下再提 PR。
 
 ## 2. Fork(重要)
 
